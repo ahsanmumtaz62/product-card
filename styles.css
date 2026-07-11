@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    background-color: white;
+}
+
+.container {
+    max-width: 110rem;
+    margin: 10rem auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+
+
+}
+
+.product {
+    background-color: white;
+    max-width: 40rem;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+    border: none;
+    box-shadow: 0 3px 15px 2px rgba(0,0,0,0.18);
+    
+
+}
+
+.image {
+    width: 35rem;
+
+
+}
+
+.heading {
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: 0.1rem;
+    margin-top: 1.8rem;
+}
+
+.para {
+    margin-left: 2rem;
+    text-align: left;
+    font-size: 18px;
+    font-weight: 300;
+    color: rgb(102, 102, 100);
+}
+
+
+.buttons {
+    display: flex;
+    justify-content: center;
+}
+
+.buttons {
+    display: flex;
+    margin-top: 2rem;
+    border-top: 1px solid rgb(220, 220, 220);
+}
+
+.remove,
+.add {
+    width: 50%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.remove {
+    border-right: 1px solid rgb(220, 220, 220);
+}
+
+.remove .removeBtn {
+    padding: 8px 18px;
+    border: 1px solid rgb(241, 159, 214);
+    background: white;
+    color: rgb(241, 159, 214);
+    cursor: pointer;
+
+}
+
+.add .addBtn {
+    padding: 8px 18px;
+    border: 1px solid rgb(200, 210, 120);
+    background: white;
+    color: rgb(200, 210, 120);
+    cursor: pointer;
+}
+
+
